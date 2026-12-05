@@ -1,0 +1,119 @@
+Test project /tmp/mkr1_sample_build
+      Start  1: BoundedQueueTest.Constructor_With_Positive_Capacity_Success
+ 1/57 Test  #1: BoundedQueueTest.Constructor_With_Positive_Capacity_Success ..........   Passed    0.00 sec
+      Start  2: BoundedQueueTest.Constructor_With_Zero_Capacity_Throws_Exception
+ 2/57 Test  #2: BoundedQueueTest.Constructor_With_Zero_Capacity_Throws_Exception .....   Passed    0.00 sec
+      Start  3: BoundedQueueTest.Constructor_With_Single_Capacity_Success
+ 3/57 Test  #3: BoundedQueueTest.Constructor_With_Single_Capacity_Success ............   Passed    0.00 sec
+      Start  4: BoundedQueueTest.Push_When_Not_Full_Success
+ 4/57 Test  #4: BoundedQueueTest.Push_When_Not_Full_Success ..........................   Passed    0.00 sec
+      Start  5: BoundedQueueTest.Push_When_Full_Throws_Exception
+ 5/57 Test  #5: BoundedQueueTest.Push_When_Full_Throws_Exception .....................   Passed    0.00 sec
+      Start  6: BoundedQueueTest.Pop_When_Empty_Throws_Exception
+ 6/57 Test  #6: BoundedQueueTest.Pop_When_Empty_Throws_Exception .....................   Passed    0.00 sec
+      Start  7: BoundedQueueTest.Front_When_Not_Empty_Success
+ 7/57 Test  #7: BoundedQueueTest.Front_When_Not_Empty_Success ........................   Passed    0.00 sec
+      Start  8: BoundedQueueTest.Front_When_Empty_Throws_Exception
+ 8/57 Test  #8: BoundedQueueTest.Front_When_Empty_Throws_Exception ...................   Passed    0.00 sec
+      Start  9: BoundedQueueTest.Size_Capacity_Returns_Correct_Values
+ 9/57 Test  #9: BoundedQueueTest.Size_Capacity_Returns_Correct_Values ................   Passed    0.00 sec
+      Start 10: BoundedQueueTest.Empty_When_No_Items_Returns_True
+10/57 Test #10: BoundedQueueTest.Empty_When_No_Items_Returns_True ....................   Passed    0.00 sec
+      Start 11: BoundedQueueTest.Full_When_Size_Equals_Capacity_Returns_True
+11/57 Test #11: BoundedQueueTest.Full_When_Size_Equals_Capacity_Returns_True .........   Passed    0.00 sec
+      Start 12: BoundedQueueTest.Full_When_Size_Less_Than_Capacity_Returns_False
+12/57 Test #12: BoundedQueueTest.Full_When_Size_Less_Than_Capacity_Returns_False .....   Passed    0.00 sec
+      Start 13: BoundedQueueTest.Push_Pop_Cycle_With_Multiple_Items
+13/57 Test #13: BoundedQueueTest.Push_Pop_Cycle_With_Multiple_Items ..................   Passed    0.00 sec
+      Start 14: BoundedQueueTest.Empty_With_Pop_Sequence
+14/57 Test #14: BoundedQueueTest.Empty_With_Pop_Sequence .............................   Passed    0.00 sec
+      Start 15: BoundedQueueTest.Capacity_Is_Not_Mutable
+15/57 Test #15: BoundedQueueTest.Capacity_Is_Not_Mutable .............................   Passed    0.00 sec
+      Start 16: Bounded_Queue_Test.Pop_When_Not_Empty_Success
+16/57 Test #16: Bounded_Queue_Test.Pop_When_Not_Empty_Success ........................   Passed    0.00 sec
+      Start 17: GCDTest.PositiveNumbers
+17/57 Test #17: GCDTest.PositiveNumbers ..............................................   Passed    0.00 sec
+      Start 18: GCDTest.ZeroAndPositive
+18/57 Test #18: GCDTest.ZeroAndPositive ..............................................   Passed    0.00 sec
+      Start 19: GCDTest.NegativeNumbers
+19/57 Test #19: GCDTest.NegativeNumbers ..............................................   Passed    0.00 sec
+      Start 20: GCDTest.EdgeCases
+20/57 Test #20: GCDTest.EdgeCases ....................................................   Passed    0.00 sec
+      Start 21: ClampTest.NormalRange
+21/57 Test #21: ClampTest.NormalRange ................................................   Passed    0.00 sec
+      Start 22: ClampTest.BelowMin
+22/57 Test #22: ClampTest.BelowMin ...................................................   Passed    0.00 sec
+      Start 23: ClampTest.AboveMax
+23/57 Test #23: ClampTest.AboveMax ...................................................   Passed    0.00 sec
+      Start 24: ClampTest.MinGreaterThanMax
+24/57 Test #24: ClampTest.MinGreaterThanMax ..........................................   Passed    0.00 sec
+      Start 25: AverageTest.NormalCase
+25/57 Test #25: AverageTest.NormalCase ...............................................   Passed    0.00 sec
+      Start 26: AverageTest.SingleElement
+26/57 Test #26: AverageTest.SingleElement ............................................   Passed    0.00 sec
+      Start 27: AverageTest.AllSameValues
+27/57 Test #27: AverageTest.AllSameValues ............................................   Passed    0.00 sec
+      Start 28: AverageTest.MixedPositiveAndNegative
+28/57 Test #28: AverageTest.MixedPositiveAndNegative .................................   Passed    0.00 sec
+      Start 29: AverageTest.EmptyVectorThrowsException
+29/57 Test #29: AverageTest.EmptyVectorThrowsException ...............................   Passed    0.00 sec
+      Start 30: AverageTest.LargeValues
+30/57 Test #30: AverageTest.LargeValues ..............................................   Passed    0.00 sec
+      Start 31: AverageTest.ZeroAndNegative
+31/57 Test #31: AverageTest.ZeroAndNegative ..........................................   Passed    0.00 sec
+      Start 32: TemperatureConversion.CelsiusToKelvin_ValidInput
+32/57 Test #32: TemperatureConversion.CelsiusToKelvin_ValidInput .....................   Passed    0.00 sec
+      Start 33: TemperatureConversion.CelsiusToFahrenheit_ValidInput
+33/57 Test #33: TemperatureConversion.CelsiusToFahrenheit_ValidInput .................   Passed    0.00 sec
+      Start 34: TemperatureConversion.FahrenheitToCelsius_ValidInput
+34/57 Test #34: TemperatureConversion.FahrenheitToCelsius_ValidInput .................   Passed    0.00 sec
+      Start 35: TemperatureConversion.CelsiusToKelvin_BelowAbsoluteZero_Throws
+35/57 Test #35: TemperatureConversion.CelsiusToKelvin_BelowAbsoluteZero_Throws .......   Passed    0.00 sec
+      Start 36: TemperatureConversion.CelsiusToFahrenheit_BelowAbsoluteZero_Throws
+36/57 Test #36: TemperatureConversion.CelsiusToFahrenheit_BelowAbsoluteZero_Throws ...   Passed    0.00 sec
+      Start 37: TemperatureConversion.FahrenheitToCelsius_BelowAbsoluteZero_Throws
+37/57 Test #37: TemperatureConversion.FahrenheitToCelsius_BelowAbsoluteZero_Throws ...   Passed    0.00 sec
+      Start 38: TemperatureConversion.AllConversions_AreConsistent
+38/57 Test #38: TemperatureConversion.AllConversions_AreConsistent ...................   Passed    0.00 sec
+      Start 39: StringToolsTest.TrimEmptyString
+39/57 Test #39: StringToolsTest.TrimEmptyString ......................................   Passed    0.00 sec
+      Start 40: StringToolsTest.TrimOnlyWhitespace
+40/57 Test #40: StringToolsTest.TrimOnlyWhitespace ...................................   Passed    0.00 sec
+      Start 41: StringToolsTest.TrimLeadingWhitespace
+41/57 Test #41: StringToolsTest.TrimLeadingWhitespace ................................   Passed    0.00 sec
+      Start 42: StringToolsTest.TrimTrailingWhitespace
+42/57 Test #42: StringToolsTest.TrimTrailingWhitespace ...............................   Passed    0.00 sec
+      Start 43: StringToolsTest.TrimBothSides
+43/57 Test #43: StringToolsTest.TrimBothSides ........................................   Passed    0.00 sec
+      Start 44: StringToolsTest.TrimSingleCharacter
+44/57 Test #44: StringToolsTest.TrimSingleCharacter ..................................   Passed    0.00 sec
+      Start 45: StringToolsTest.CountWordsEmptyString
+45/57 Test #45: StringToolsTest.CountWordsEmptyString ................................   Passed    0.00 sec
+      Start 46: StringToolsTest.CountWordsSingleWord
+46/57 Test #46: StringToolsTest.CountWordsSingleWord .................................   Passed    0.00 sec
+      Start 47: StringToolsTest.CountWordsMultipleWords
+47/57 Test #47: StringToolsTest.CountWordsMultipleWords ..............................   Passed    0.00 sec
+      Start 48: StringToolsTest.CountWordsWithMultipleSpaces
+48/57 Test #48: StringToolsTest.CountWordsWithMultipleSpaces .........................   Passed    0.00 sec
+      Start 49: StringToolsTest.CountWordsNoSpaces
+49/57 Test #49: StringToolsTest.CountWordsNoSpaces ...................................   Passed    0.00 sec
+      Start 50: StringToolsTest.IsPalindromeAlnumEmptyString
+50/57 Test #50: StringToolsTest.IsPalindromeAlnumEmptyString .........................   Passed    0.00 sec
+      Start 51: StringToolsTest.IsPalindromeAlnumSingleChar
+51/57 Test #51: StringToolsTest.IsPalindromeAlnumSingleChar ..........................   Passed    0.00 sec
+      Start 52: StringToolsTest.IsPalindromeAlnumTwoChars
+52/57 Test #52: StringToolsTest.IsPalindromeAlnumTwoChars ............................   Passed    0.00 sec
+      Start 53: StringToolsTest.IsPalindromeAlnumLongerPalindrome
+53/57 Test #53: StringToolsTest.IsPalindromeAlnumLongerPalindrome ....................   Passed    0.00 sec
+      Start 54: StringToolsTest.IsPalindromeAlnumNonPalindrome
+54/57 Test #54: StringToolsTest.IsPalindromeAlnumNonPalindrome .......................   Passed    0.00 sec
+      Start 55: StringToolsTest.IsPalindromeAlnumWithMixedCaseAndNumbers
+55/57 Test #55: StringToolsTest.IsPalindromeAlnumWithMixedCaseAndNumbers .............   Passed    0.00 sec
+      Start 56: StringToolsTest.IsPalindromeAlnumWithSpecialChars
+56/57 Test #56: StringToolsTest.IsPalindromeAlnumWithSpecialChars ....................   Passed    0.00 sec
+      Start 57: StringToolsTest.IsPalindromeAlnumOnlyNonAlnum
+57/57 Test #57: StringToolsTest.IsPalindromeAlnumOnlyNonAlnum ........................   Passed    0.00 sec
+
+100% tests passed out of 57
+
+Total Test time (real) =   0.11 sec

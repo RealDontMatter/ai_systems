@@ -1,0 +1,27 @@
+Проєкт:          /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project
+Вхідна папка:    /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src
+Заголовки:       /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include
+Вихідна папка:   /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests
+Пропущено точку входу: src/main.cpp (використайте --include-main за потреби)
+Знайдено модулів: 4
+Провайдер:       ollama
+AI Endpoint:     http://localhost:11434
+Модель:          qwen3:4b-instruct-2507-q4_K_M
+Режим пам'яті:   лише оперативна пам'ять / CPU-only (GPU вимкнено), num_ctx=8192
+
+[1/4] Генерація тестів для `math_utils`... готово за 79.0 с -> tests/test_math_utils.cpp (токенів: 1550, синтаксис OK)
+[2/4] Генерація тестів для `temperature`... готово за 57.5 с -> tests/test_temperature.cpp (токенів: 1305, синтаксис FAIL) [попередження: помилка синтаксису g++: /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_temperature.cpp:11:22: error: ‘celsius_to_kel_15’ was not declared in this scope]
+[3/4] Генерація тестів для `text/string_tools`... готово за 92.2 с -> tests/text/test_string_tools.cpp (токенів: 1737, синтаксис FAIL) [попередження: помилка синтаксису g++: /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/text/test_string_tools.cpp:49:44: error: macro ‘TEST’ requires 2 arguments, but only 1 given]
+[4/4] Генерація тестів для `bounded_queue`... готово за 88.3 с -> tests/test_bounded_queue.cpp (токенів: 1578, синтаксис OK)
+
+Лог прогону збережено до: evidence/runs.jsonl
+
+--- Підсумок ---
+Згенеровано:     4
+Пропущено:       0
+Помилок:         0
+Синтаксис C++:   2/4 без помилок g++
+Загальний час:   319.9 с
+Всього токенів:  6170
+
+[ВАЖЛИВО] Згенеровані ШІ тести можуть містити неточні очікувані значення або неповне покриття. Обов'язково перегляньте код у `tests/` вручну та скомпілюйте/запустіть тести через Google Test перед використанням у проєкті.

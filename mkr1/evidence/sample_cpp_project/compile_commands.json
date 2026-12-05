@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++  -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/project_lib.dir/src/math_utils.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/math_utils.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/math_utils.cpp",
+  "output": "CMakeFiles/project_lib.dir/src/math_utils.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++  -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/project_lib.dir/src/text/string_tools.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/text/string_tools.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/text/string_tools.cpp",
+  "output": "CMakeFiles/project_lib.dir/src/text/string_tools.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++  -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/project_lib.dir/src/temperature.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/temperature.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/temperature.cpp",
+  "output": "CMakeFiles/project_lib.dir/src/temperature.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++  -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/app_demo.dir/src/main.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/main.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src/main.cpp",
+  "output": "CMakeFiles/app_demo.dir/src/main.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/unit_tests.dir/tests/test_bounded_queue.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_bounded_queue.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_bounded_queue.cpp",
+  "output": "CMakeFiles/unit_tests.dir/tests/test_bounded_queue.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/unit_tests.dir/tests/test_math_utils.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_math_utils.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_math_utils.cpp",
+  "output": "CMakeFiles/unit_tests.dir/tests/test_math_utils.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/unit_tests.dir/tests/test_temperature.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_temperature.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/test_temperature.cpp",
+  "output": "CMakeFiles/unit_tests.dir/tests/test_temperature.cpp.o"
+},
+{
+  "directory": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/out/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/include -I/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/src -std=gnu++17 -o CMakeFiles/unit_tests.dir/tests/text/test_string_tools.cpp.o -c /media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/text/test_string_tools.cpp",
+  "file": "/media/shared/ztu/7/ai/mkr1/evidence/sample_cpp_project/tests/text/test_string_tools.cpp",
+  "output": "CMakeFiles/unit_tests.dir/tests/text/test_string_tools.cpp.o"
+}
+]
